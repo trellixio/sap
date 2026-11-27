@@ -15,6 +15,9 @@ Install the extras the app needs:
 pip install "sapx[beanie,taskiq]"
 ```
 
+Upgrading from 0.5? `pip install sapx` no longer installs pymongo, beanie or celery, and several modules moved:
+follow [Upgrading from 0.5](CHANGELOG.md#upgrading-from-05) in the changelog.
+
 ## 🔨 Installing
 
 ### Python 3.12
